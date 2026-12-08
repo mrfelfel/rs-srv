@@ -9,8 +9,6 @@
 written in Go. It is studied here as a reference implementation of the MTProto
 server side: transport, sessions, RPC dispatch, updates, and storage.
 
-[中文 README](README.zh-CN.md)
-
 <details>
 <summary>Telegram Desktop and Android compatibility screenshots</summary>
 

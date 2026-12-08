@@ -64,8 +64,6 @@ var allowedPaths = []string{
 	"docs/bot-api.ru.md",
 	"docs/push-notifications.zh-CN.md",
 	"docs/push-notifications.ru.md",
-	"README.zh-CN.md",
-	"README.md",                                   // holds the "中文 README" locale link
 	"deploy/update/manifest.example.json",         // localized "notes" en/ru
 	"deploy/migrations/0167_premium_stars.up.sql", // seeded Russian bot text
 	"internal/store/postgres/premium.go",          // seeded Russian premium-bot profile text
